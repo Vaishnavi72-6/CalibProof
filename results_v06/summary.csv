@@ -1,0 +1,19 @@
+case,adc_bits,coefficient_fraction_bits,output_fraction_bits,noise_uv,offset_lower,offset_upper,pool_size,full_separated,full_ambiguous,full_unknown,status,reason,minimum_size,selected_inputs_uv,test_reduction_pct,cegis_pair_queries,master_candidates_examined,clauses,iterations,lower_bound_checks,baseline_status,baseline_reason,baseline_pair_queries,baseline_candidates_examined
+A8_low_requant,8,6,2,1000,-1/32,1/32,9,12,3,0,optimal,,3,0 125000 999999,66.66666666666667,36,89,7,3,46,optimal,,87,58
+A8_low_requant,8,6,2,1000,-1/32,1/32,17,14,1,0,optimal,,3,125000 156250 906250,82.3529411764706,28,481,9,2,154,optimal,,582,480
+A8_low_requant,8,6,2,1000,-1/32,1/32,25,14,1,0,optimal,,3,125000 156250 906250,88.0,28,1313,9,2,326,optimal,,1763,1312
+A12_low_requant,12,6,2,1000,-1/32,1/32,9,10,5,0,optimal,,2,125000 999999,77.77777777777777,20,31,3,2,10,optimal,,51,30
+A12_low_requant,12,6,2,1000,-1/32,1/32,17,12,3,0,optimal,,2,156250 906250,88.23529411764706,24,87,6,2,18,optimal,,121,86
+A12_low_requant,12,6,2,1000,-1/32,1/32,25,14,1,0,optimal,,3,156250 343750 906250,88.0,28,1550,9,2,326,optimal,,1922,1549
+A8_wide_offset,8,6,6,1000,-3/32,3/32,9,11,4,0,optimal,,3,0 125000 999999,66.66666666666667,44,106,9,4,46,optimal,,137,58
+A8_wide_offset,8,6,6,1000,-3/32,3/32,17,11,4,0,optimal,,3,0 125000 999999,82.3529411764706,44,304,9,4,154,optimal,,534,195
+A8_wide_offset,8,6,6,1000,-3/32,3/32,25,11,4,0,optimal,,3,0 125000 999999,88.0,44,596,11,4,326,optimal,,1116,411
+A8_equal_zero_noise,8,8,8,0,-1/32,1/32,9,12,3,0,optimal,,2,0 750000,77.77777777777777,36,25,5,3,10,optimal,,40,16
+A8_equal_zero_noise,8,8,8,0,-1/32,1/32,17,12,3,0,optimal,,2,0 656250,88.23529411764706,60,72,7,5,18,optimal,,74,29
+A8_equal_zero_noise,8,8,8,0,-1/32,1/32,25,12,3,0,optimal,,2,0 593750,92.0,96,159,10,8,26,optimal,,103,41
+A12_mid_partial,12,10,6,1000,-1/32,1/32,9,13,2,0,optimal,,3,0 125000 999999,66.66666666666667,52,106,9,4,46,optimal,,199,58
+A12_mid_partial,12,10,6,1000,-1/32,1/32,17,13,2,0,optimal,,3,0 125000 999999,82.3529411764706,52,304,9,4,154,optimal,,959,195
+A12_mid_partial,12,10,6,1000,-1/32,1/32,25,13,2,0,optimal,,3,0 93750 999999,88.0,52,556,9,4,326,optimal,,2120,391
+A12_large_partial,12,16,12,1000,-1/32,1/32,9,12,3,0,optimal,,2,0 750000,77.77777777777777,36,25,5,3,10,optimal,,40,16
+A12_large_partial,12,16,12,1000,-1/32,1/32,17,12,3,0,optimal,,2,0 656250,88.23529411764706,48,57,6,4,18,optimal,,74,29
+A12_large_partial,12,16,12,1000,-1/32,1/32,25,12,3,0,optimal,,2,0 593750,92.0,84,139,9,7,26,optimal,,103,41

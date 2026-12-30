@@ -1,0 +1,35 @@
+case,family,profile,adc_bits,coefficient_bits,output_bits,noise_uv,pool_size,full_separated,full_ambiguous,lazy_status,lazy_minimum,selected_inputs_uv,lazy_pair_queries,lazy_clauses,lazy_master_checks,lazy_proof_bytes,explicit_status,explicit_reason,explicit_minimum,explicit_admitted_pairs,explicit_visited_pairs,explicit_pair_queries,explicit_clauses,explicit_master_checks,explicit_proof_bytes,greedy_status,greedy_size
+A8_low_requant_p9,synthetic,ideal_original,8,6,2,1000,9,12,3,optimal,3,0 125000 999999,36,7,89,1586,optimal,,3,15,15,12,9,58,1813,feasible,3
+A8_low_requant_p17,synthetic,ideal_original,8,6,2,1000,17,14,1,optimal,3,125000 156250 906250,28,9,481,1997,optimal,,3,18,18,14,13,480,2508,feasible,3
+A8_low_requant_p25,synthetic,ideal_original,8,6,2,1000,25,14,1,optimal,3,125000 156250 906250,28,9,1313,2084,optimal,,3,18,18,14,13,1312,2662,feasible,3
+A12_low_requant_p9,synthetic,ideal_original,12,6,2,1000,9,10,5,optimal,2,125000 999999,20,3,31,1020,optimal,,2,12,12,10,5,30,1243,feasible,2
+A12_low_requant_p17,synthetic,ideal_original,12,6,2,1000,17,12,3,optimal,2,156250 906250,24,6,87,1520,optimal,,2,15,15,12,9,86,1910,feasible,2
+A12_low_requant_p25,synthetic,ideal_original,12,6,2,1000,25,14,1,optimal,3,156250 343750 906250,28,9,1550,2078,optimal,,3,18,18,14,13,1549,2652,feasible,3
+A8_wide_offset_p9,synthetic,ideal_original,8,6,6,1000,9,11,4,optimal,3,0 125000 999999,44,9,106,4030,optimal,,3,1859,1859,11,29,58,6181,feasible,3
+A8_wide_offset_p17,synthetic,ideal_original,8,6,6,1000,17,11,4,optimal,3,0 125000 999999,44,9,304,4165,optimal,,3,1859,1859,11,61,195,10630,feasible,3
+A8_wide_offset_p25,synthetic,ideal_original,8,6,6,1000,25,11,4,optimal,3,0 125000 999999,44,11,596,4593,optimal,,3,1859,1859,11,101,411,17280,feasible,3
+A8_equal_zero_noise_p9,synthetic,ideal_original,8,8,8,0,9,12,3,optimal,2,0 750000,36,5,25,1383,optimal,,2,3468,3468,12,17,16,2635,feasible,2
+A8_equal_zero_noise_p17,synthetic,ideal_original,8,8,8,0,17,12,3,optimal,2,0 656250,60,7,72,1737,optimal,,2,3468,3468,12,32,29,4919,feasible,2
+A8_equal_zero_noise_p25,synthetic,ideal_original,8,8,8,0,25,12,3,optimal,2,0 593750,96,10,159,2329,optimal,,2,3468,3468,12,70,41,11451,feasible,2
+A12_mid_partial_p9,synthetic,ideal_original,12,10,6,1000,9,13,2,optimal,3,0 125000 999999,52,9,106,2718,optimal,,3,325,325,13,23,58,4267,feasible,3
+A12_mid_partial_p17,synthetic,ideal_original,12,10,6,1000,17,13,2,optimal,3,0 125000 999999,52,9,304,2850,optimal,,3,325,325,13,32,195,5802,feasible,3
+A12_mid_partial_p25,synthetic,ideal_original,12,10,6,1000,25,13,2,optimal,3,0 93750 999999,52,9,556,2997,optimal,,3,325,325,13,46,391,8444,feasible,3
+A12_large_partial_p9,synthetic,ideal_original,12,16,12,1000,9,12,3,optimal,2,0 750000,36,5,25,1392,skipped,effective_pair_budget,,792588,0,0,0,0,,not_run,
+A12_large_partial_p17,synthetic,ideal_original,12,16,12,1000,17,12,3,optimal,2,0 656250,48,6,57,1618,skipped,effective_pair_budget,,792588,0,0,0,0,,not_run,
+A12_large_partial_p25,synthetic,ideal_original,12,16,12,1000,25,12,3,optimal,2,0 593750,84,9,139,2202,skipped,effective_pair_budget,,792588,0,0,0,0,,not_run,
+MCP_C12_O10_N0_ideal,datasheet_informed,ideal,12,12,10,0,25,14,1,optimal,2,315000 4999995,28,7,95,2153,optimal,,2,14,14,14,7,94,2153,feasible,2
+MCP_C12_O10_N0_offset_only,datasheet_informed,offset_only,12,12,10,0,25,12,3,optimal,2,0 2968750,24,7,42,1981,optimal,,2,12,12,12,7,41,1981,feasible,2
+MCP_C12_O10_N0_B_envelope,datasheet_informed,B_envelope,12,12,10,0,25,9,6,optimal,2,0 2656250,18,5,41,1437,optimal,,2,9,9,9,5,40,1437,feasible,2
+MCP_C12_O10_N0_C_envelope,datasheet_informed,C_envelope,12,12,10,0,25,9,6,optimal,2,0 2656250,18,5,41,1397,optimal,,2,9,9,9,5,40,1397,feasible,2
+MCP_C12_O10_N1000_ideal,datasheet_informed,ideal,12,12,10,1000,25,14,1,optimal,2,315000 4999995,28,7,95,2149,optimal,,2,14,14,14,7,94,2149,feasible,2
+MCP_C12_O10_N1000_offset_only,datasheet_informed,offset_only,12,12,10,1000,25,12,3,optimal,2,0 3281250,24,7,43,1973,optimal,,2,12,12,12,7,42,1973,feasible,2
+MCP_C12_O10_N1000_B_envelope,datasheet_informed,B_envelope,12,12,10,1000,25,9,6,optimal,2,0 2656250,18,5,41,1401,optimal,,2,9,9,9,5,40,1401,feasible,2
+MCP_C12_O10_N1000_C_envelope,datasheet_informed,C_envelope,12,12,10,1000,25,9,6,optimal,2,0 2656250,18,4,41,1246,optimal,,2,9,9,9,4,40,1246,feasible,2
+MCP_C16_O12_N0_ideal,datasheet_informed,ideal,12,16,12,0,25,12,3,optimal,1,2656250,24,4,17,1578,optimal,,1,108,108,12,13,16,3034,feasible,1
+MCP_C16_O12_N0_offset_only,datasheet_informed,offset_only,12,16,12,0,25,12,3,optimal,2,0 2968750,36,6,58,1814,optimal,,2,108,108,12,16,41,3323,feasible,3
+MCP_C16_O12_N0_B_envelope,datasheet_informed,B_envelope,12,16,12,0,25,9,6,optimal,2,0 2656250,18,4,41,1314,optimal,,2,81,81,9,10,40,2176,feasible,2
+MCP_C16_O12_N0_C_envelope,datasheet_informed,C_envelope,12,16,12,0,25,9,6,optimal,2,0 2656250,18,4,41,1298,optimal,,2,81,81,9,11,40,2320,feasible,2
+MCP_C16_O12_N1000_ideal,datasheet_informed,ideal,12,16,12,1000,25,12,3,optimal,1,2656250,24,4,17,1574,optimal,,1,108,108,12,14,16,3175,feasible,1
+MCP_C16_O12_N1000_offset_only,datasheet_informed,offset_only,12,16,12,1000,25,12,3,optimal,2,0 3281250,36,5,83,1658,optimal,,2,108,108,12,15,42,3132,feasible,3
+MCP_C16_O12_N1000_B_envelope,datasheet_informed,B_envelope,12,16,12,1000,25,9,6,optimal,2,0 2656250,18,4,41,1300,optimal,,2,81,81,9,12,40,2461,feasible,2
+MCP_C16_O12_N1000_C_envelope,datasheet_informed,C_envelope,12,16,12,1000,25,9,6,optimal,2,0 2656250,18,4,41,1281,optimal,,2,81,81,9,12,40,2409,feasible,2

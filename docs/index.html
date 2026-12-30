@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CalibProof | Calibration evidence explorer</title>
+<meta name="description" content="Explore verified finite-pool calibration test-suite certificates.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="mark" aria-hidden="true">CP</span><div>CalibProof <small>Calibration evidence explorer</small></div></div>
+  <div class="topright"><span class="status"><span class="dot"></span> Offline reference evidence</span><a href="#method">Method &amp; limits</a></div>
+</header>
+<main>
+  <section class="hero">
+    <div><p class="eyebrow">Scientific instrumentation · Formal verification</p><h1>Find the smallest<br>provable calibration suite.</h1><p>Explore saved results for six fixed-point software models under bounded uncertainty. Change a stimulus selection and replay its recorded hitting-set lower bound.</p></div>
+    <div class="hero-side"><span>FINITE CANDIDATE POOL</span><strong>ADC → fixed-point → output</strong><div class="pipeline"><div>Stimuli<small>9–25 inputs</small></div><b>→</b><div>Model pairs<small>15 comparisons</small></div><b>→</b><div>Proof<small>Minimum suite</small></div></div></div>
+  </section>
+  <section class="metrics" aria-label="Experiment overview">
+    <article><span>Certified optima</span><strong id="mOptimal">—</strong><small>All loaded cases</small></article>
+    <article><span>Exact baseline agreement</span><strong id="mMatch">—</strong><small id="mSkip">—</small></article>
+    <article><span>Constraint reduction</span><strong id="mClause">—</strong><small>Matched cases only</small></article>
+    <article><span>Proof size reduction</span><strong id="mBytes">—</strong><small>Selected-suite artifacts</small></article>
+  </section>
+  <section class="workspace">
+    <aside class="panel navigation">
+      <h2>Experiment cases</h2>
+      <label for="family">Workload</label><select id="family"><option value="all">All cases</option><option value="synthetic">Synthetic</option><option value="datasheet_informed">ADC datasheet-informed</option></select>
+      <label for="search">Find a case</label><input id="search" type="search" placeholder="Search name or profile">
+      <div id="caseList" class="case-list" role="list" aria-label="Cases"></div>
+      <p id="source" class="source"></p>
+    </aside>
+    <section class="detail" aria-label="Case details">
+      <article class="panel casehead"><div><div class="tag" id="caseFamily">—</div><h2 id="caseTitle">—</h2><p id="configuration"></p></div><div class="case-score"><strong id="separated">—</strong><span>separable pairs</span></div></article>
+      <article class="panel">
+        <div class="sectionhead"><div><h2>Stimulus selection</h2><p>Click a voltage to include or remove it. Necessity-mask coverage updates immediately.</p></div><span id="selectionCount" class="pill"></span></div>
+        <div class="voltage-caption"><span>0 V</span><span id="vmax">5 V</span></div><div class="rail" id="rail" aria-hidden="true"></div>
+        <div class="stimuli" id="stimuli" aria-label="Candidate voltages"></div>
+        <div class="actions"><button class="primary" id="restore">Use certified suite</button><button id="clear">Clear selection</button><button id="replay">Replay saved lower bound</button></div>
+        <div class="coverage" aria-live="polite"><div><strong id="coverageText">—</strong><span id="coverageHint"></span></div><div class="progress"><div id="progressFill"></div></div></div>
+        <p id="replayResult" class="result" role="status">Replay checks whether every smaller subset misses a recorded necessary clause.</p>
+      </article>
+      <div class="split">
+        <article class="panel"><div class="sectionhead"><div><h2>Pair classification</h2><p>Full-pool exact decisions</p></div></div>
+          <div class="pair-legend"><span><i class="sep"></i> Separable (UNSAT)</span><span><i class="amb"></i> Ambiguous (SAT)</span></div>
+          <div id="pairs" class="pairs"></div>
+          <label for="pairDetail">Inspect pair evidence</label><select id="pairDetail"></select><div class="evidence" id="pairEvidence"></div>
+        </article>
+        <article class="panel"><h2>Baseline comparison</h2><p class="sub">Same model and finite input pool</p><div id="baseline"></div><h3>Certificate generation</h3><div id="trace" class="trace"></div></article>
+      </div>
+      <article class="panel" id="method">
+        <h2>What the certificate establishes</h2>
+        <ol class="method"><li>Determine which pairs of modeled behaviors cannot share any observation vector.</li><li>Use ambiguity witnesses to build necessary rejection masks for candidate voltages.</li><li>Find the smallest mask-hitting subset and certify all target pair separations with the exact Python engine.</li></ol>
+        <p class="notice"><strong>Scope:</strong> this browser replays stored mask coverage and the cardinality lower bound only. It does not recompute physical ADC behavior, validate the mask offsets or replay upper-bound rectangle proofs. Use the Python verifier for those checks. The ADC profiles are synthetic, not device measurements. No claim of worldwide novelty or hardware certification is made.</p>
+        <pre id="command">python -m calibproof.final_verify results_final_validation</pre>
+      </article>
+    </section>
+  </section>
+</main>
+<footer>CalibProof · Offline research prototype · <a href="#method">Interpretation and limitations</a></footer>
+<script src="data.js"></script><script src="logic.js"></script><script src="app.js"></script>
+</body>
+</html>

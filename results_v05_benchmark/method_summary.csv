@@ -1,0 +1,5 @@
+method,instances,conclusive,sat,unsat,unknown,skipped,median_of_instance_medians_seconds,median_unsat_certificate_bytes
+compressed_tree,240,240,53,187,0,0,0.0003853700000036042,13
+raw_enum,240,180,39,141,0,60,0.0018540639999855557,
+raw_tree,240,240,53,187,0,0,0.000400802499996189,13
+smt,240,240,53,187,0,0,0.012922150500003227,

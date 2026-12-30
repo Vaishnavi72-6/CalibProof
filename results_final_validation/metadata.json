@@ -1,0 +1,578 @@
+{
+  "machine": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.16",
+  "datasheet": "https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/21290F.pdf",
+  "profiles": {
+    "ideal": [
+      0,
+      0,
+      0
+    ],
+    "offset_only": [
+      3,
+      0,
+      0
+    ],
+    "B_envelope": [
+      3,
+      5,
+      1
+    ],
+    "C_envelope": [
+      3,
+      5,
+      2
+    ]
+  },
+  "repeats": 3,
+  "seed": 20261230,
+  "explicit_limit": 250000,
+  "node_limit": 100000,
+  "master_limit": 200000,
+  "cases": [
+    {
+      "case": "A8_low_requant_p9",
+      "family": "synthetic",
+      "setup": {
+        "adc_bits": 8,
+        "coefficient_fraction_bits": 6,
+        "output_fraction_bits": 2,
+        "noise_uv": 1000,
+        "reference_uv": 1000000,
+        "output_integer_bits": 1,
+        "coefficient_integer_bits": 3
+      },
+      "offset_bound": "1/32",
+      "pool_size": 9,
+      "profile": "ideal_original"
+    },
+    {
+      "case": "A8_low_requant_p17",
+      "family": "synthetic",
+      "setup": {
+        "adc_bits": 8,
+        "coefficient_fraction_bits": 6,
+        "output_fraction_bits": 2,
+        "noise_uv": 1000,
+        "reference_uv": 1000000,
+        "output_integer_bits": 1,
+        "coefficient_integer_bits": 3
+      },
+      "offset_bound": "1/32",
+      "pool_size": 17,
+      "profile": "ideal_original"
+    },
+    {
+      "case": "A8_low_requant_p25",
+      "family": "synthetic",
+      "setup": {
+        "adc_bits": 8,
+        "coefficient_fraction_bits": 6,
+        "output_fraction_bits": 2,
+        "noise_uv": 1000,
+        "reference_uv": 1000000,
+        "output_integer_bits": 1,
+        "coefficient_integer_bits": 3
+      },
+      "offset_bound": "1/32",
+      "pool_size": 25,
+      "profile": "ideal_original"
+    },
+    {
+      "case": "A12_low_requant_p9",
+      "family": "synthetic",
+      "setup": {
+        "adc_bits": 12,
+        "coefficient_fraction_bits": 6,
+        "output_fraction_bits": 2,
+        "noise_uv": 1000,
+        "reference_uv": 1000000,
+        "output_integer_bits": 1,
+        "coefficient_integer_bits": 3
+      },
+      "offset_bound": "1/32",
+      "pool_size": 9,
+      "profile": "ideal_original"
+    },
+    {
+      "case": "A12_low_requant_p17",
+      "family": "synthetic",
+      "setup": {
+        "adc_bits": 12,
+        "coefficient_fraction_bits": 6,
+        "output_fraction_bits": 2,
+        "noise_uv": 1000,
+        "reference_uv": 1000000,
+        "output_integer_bits": 1,
+        "coefficient_integer_bits": 3
+      },
+      "offset_bound": "1/32",
+      "pool_size": 17,
+      "profile": "ideal_original"
+    },
+    {
+      "case": "A12_low_requant_p25",
+      "family": "synthetic",
+      "setup": {
+        "adc_bits": 12,
+        "coefficient_fraction_bits": 6,
+        "output_fraction_bits": 2,
+        "noise_uv": 1000,
+        "reference_uv": 1000000,
+        "output_integer_bits": 1,
+        "coefficient_integer_bits": 3
+      },
+      "offset_bound": "1/32",
+      "pool_size": 25,
+      "profile": "ideal_original"
+    },
+    {
+      "case": "A8_wide_offset_p9",
+      "family": "synthetic",
+      "setup": {
+        "adc_bits": 8,
+        "coefficient_fraction_bits": 6,
+        "output_fraction_bits": 6,
+        "noise_uv": 1000,
+        "reference_uv": 1000000,
+        "output_integer_bits": 1,
+        "coefficient_integer_bits": 3
+      },
+      "offset_bound": "3/32",
+      "pool_size": 9,
+      "profile": "ideal_original"
+    },
+    {
+      "case": "A8_wide_offset_p17",
+      "family": "synthetic",
+      "setup": {
+        "adc_bits": 8,
+        "coefficient_fraction_bits": 6,
+        "output_fraction_bits": 6,
+        "noise_uv": 1000,
+        "reference_uv": 1000000,
+        "output_integer_bits": 1,
+        "coefficient_integer_bits": 3
+      },
+      "offset_bound": "3/32",
+      "pool_size": 17,
+      "profile": "ideal_original"
+    },
+    {
+      "case": "A8_wide_offset_p25",
+      "family": "synthetic",
+      "setup": {
+        "adc_bits": 8,
+        "coefficient_fraction_bits": 6,
+        "output_fraction_bits": 6,
+        "noise_uv": 1000,
+        "reference_uv": 1000000,
+        "output_integer_bits": 1,
+        "coefficient_integer_bits": 3
+      },
+      "offset_bound": "3/32",
+      "pool_size": 25,
+      "profile": "ideal_original"
+    },
+    {
+      "case": "A8_equal_zero_noise_p9",
+      "family": "synthetic",
+      "setup": {
+        "adc_bits": 8,
+        "coefficient_fraction_bits": 8,
+        "output_fraction_bits": 8,
+        "noise_uv": 0,
+        "reference_uv": 1000000,
+        "output_integer_bits": 1,
+        "coefficient_integer_bits": 3
+      },
+      "offset_bound": "1/32",
+      "pool_size": 9,
+      "profile": "ideal_original"
+    },
+    {
+      "case": "A8_equal_zero_noise_p17",
+      "family": "synthetic",
+      "setup": {
+        "adc_bits": 8,
+        "coefficient_fraction_bits": 8,
+        "output_fraction_bits": 8,
+        "noise_uv": 0,
+        "reference_uv": 1000000,
+        "output_integer_bits": 1,
+        "coefficient_integer_bits": 3
+      },
+      "offset_bound": "1/32",
+      "pool_size": 17,
+      "profile": "ideal_original"
+    },
+    {
+      "case": "A8_equal_zero_noise_p25",
+      "family": "synthetic",
+      "setup": {
+        "adc_bits": 8,
+        "coefficient_fraction_bits": 8,
+        "output_fraction_bits": 8,
+        "noise_uv": 0,
+        "reference_uv": 1000000,
+        "output_integer_bits": 1,
+        "coefficient_integer_bits": 3
+      },
+      "offset_bound": "1/32",
+      "pool_size": 25,
+      "profile": "ideal_original"
+    },
+    {
+      "case": "A12_mid_partial_p9",
+      "family": "synthetic",
+      "setup": {
+        "adc_bits": 12,
+        "coefficient_fraction_bits": 10,
+        "output_fraction_bits": 6,
+        "noise_uv": 1000,
+        "reference_uv": 1000000,
+        "output_integer_bits": 1,
+        "coefficient_integer_bits": 3
+      },
+      "offset_bound": "1/32",
+      "pool_size": 9,
+      "profile": "ideal_original"
+    },
+    {
+      "case": "A12_mid_partial_p17",
+      "family": "synthetic",
+      "setup": {
+        "adc_bits": 12,
+        "coefficient_fraction_bits": 10,
+        "output_fraction_bits": 6,
+        "noise_uv": 1000,
+        "reference_uv": 1000000,
+        "output_integer_bits": 1,
+        "coefficient_integer_bits": 3
+      },
+      "offset_bound": "1/32",
+      "pool_size": 17,
+      "profile": "ideal_original"
+    },
+    {
+      "case": "A12_mid_partial_p25",
+      "family": "synthetic",
+      "setup": {
+        "adc_bits": 12,
+        "coefficient_fraction_bits": 10,
+        "output_fraction_bits": 6,
+        "noise_uv": 1000,
+        "reference_uv": 1000000,
+        "output_integer_bits": 1,
+        "coefficient_integer_bits": 3
+      },
+      "offset_bound": "1/32",
+      "pool_size": 25,
+      "profile": "ideal_original"
+    },
+    {
+      "case": "A12_large_partial_p9",
+      "family": "synthetic",
+      "setup": {
+        "adc_bits": 12,
+        "coefficient_fraction_bits": 16,
+        "output_fraction_bits": 12,
+        "noise_uv": 1000,
+        "reference_uv": 1000000,
+        "output_integer_bits": 1,
+        "coefficient_integer_bits": 3
+      },
+      "offset_bound": "1/32",
+      "pool_size": 9,
+      "profile": "ideal_original"
+    },
+    {
+      "case": "A12_large_partial_p17",
+      "family": "synthetic",
+      "setup": {
+        "adc_bits": 12,
+        "coefficient_fraction_bits": 16,
+        "output_fraction_bits": 12,
+        "noise_uv": 1000,
+        "reference_uv": 1000000,
+        "output_integer_bits": 1,
+        "coefficient_integer_bits": 3
+      },
+      "offset_bound": "1/32",
+      "pool_size": 17,
+      "profile": "ideal_original"
+    },
+    {
+      "case": "A12_large_partial_p25",
+      "family": "synthetic",
+      "setup": {
+        "adc_bits": 12,
+        "coefficient_fraction_bits": 16,
+        "output_fraction_bits": 12,
+        "noise_uv": 1000,
+        "reference_uv": 1000000,
+        "output_integer_bits": 1,
+        "coefficient_integer_bits": 3
+      },
+      "offset_bound": "1/32",
+      "pool_size": 25,
+      "profile": "ideal_original"
+    },
+    {
+      "case": "MCP_C12_O10_N0_ideal",
+      "family": "datasheet_informed",
+      "setup": {
+        "adc_bits": 12,
+        "coefficient_fraction_bits": 12,
+        "output_fraction_bits": 10,
+        "noise_uv": 0,
+        "reference_uv": 5000000,
+        "output_integer_bits": 1,
+        "coefficient_integer_bits": 3
+      },
+      "offset_bound": "1/4096",
+      "pool_size": 25,
+      "profile": "ideal"
+    },
+    {
+      "case": "MCP_C12_O10_N0_offset_only",
+      "family": "datasheet_informed",
+      "setup": {
+        "adc_bits": 12,
+        "coefficient_fraction_bits": 12,
+        "output_fraction_bits": 10,
+        "noise_uv": 0,
+        "reference_uv": 5000000,
+        "output_integer_bits": 1,
+        "coefficient_integer_bits": 3
+      },
+      "offset_bound": "1/4096",
+      "pool_size": 25,
+      "profile": "offset_only"
+    },
+    {
+      "case": "MCP_C12_O10_N0_B_envelope",
+      "family": "datasheet_informed",
+      "setup": {
+        "adc_bits": 12,
+        "coefficient_fraction_bits": 12,
+        "output_fraction_bits": 10,
+        "noise_uv": 0,
+        "reference_uv": 5000000,
+        "output_integer_bits": 1,
+        "coefficient_integer_bits": 3
+      },
+      "offset_bound": "1/4096",
+      "pool_size": 25,
+      "profile": "B_envelope"
+    },
+    {
+      "case": "MCP_C12_O10_N0_C_envelope",
+      "family": "datasheet_informed",
+      "setup": {
+        "adc_bits": 12,
+        "coefficient_fraction_bits": 12,
+        "output_fraction_bits": 10,
+        "noise_uv": 0,
+        "reference_uv": 5000000,
+        "output_integer_bits": 1,
+        "coefficient_integer_bits": 3
+      },
+      "offset_bound": "1/4096",
+      "pool_size": 25,
+      "profile": "C_envelope"
+    },
+    {
+      "case": "MCP_C12_O10_N1000_ideal",
+      "family": "datasheet_informed",
+      "setup": {
+        "adc_bits": 12,
+        "coefficient_fraction_bits": 12,
+        "output_fraction_bits": 10,
+        "noise_uv": 1000,
+        "reference_uv": 5000000,
+        "output_integer_bits": 1,
+        "coefficient_integer_bits": 3
+      },
+      "offset_bound": "1/4096",
+      "pool_size": 25,
+      "profile": "ideal"
+    },
+    {
+      "case": "MCP_C12_O10_N1000_offset_only",
+      "family": "datasheet_informed",
+      "setup": {
+        "adc_bits": 12,
+        "coefficient_fraction_bits": 12,
+        "output_fraction_bits": 10,
+        "noise_uv": 1000,
+        "reference_uv": 5000000,
+        "output_integer_bits": 1,
+        "coefficient_integer_bits": 3
+      },
+      "offset_bound": "1/4096",
+      "pool_size": 25,
+      "profile": "offset_only"
+    },
+    {
+      "case": "MCP_C12_O10_N1000_B_envelope",
+      "family": "datasheet_informed",
+      "setup": {
+        "adc_bits": 12,
+        "coefficient_fraction_bits": 12,
+        "output_fraction_bits": 10,
+        "noise_uv": 1000,
+        "reference_uv": 5000000,
+        "output_integer_bits": 1,
+        "coefficient_integer_bits": 3
+      },
+      "offset_bound": "1/4096",
+      "pool_size": 25,
+      "profile": "B_envelope"
+    },
+    {
+      "case": "MCP_C12_O10_N1000_C_envelope",
+      "family": "datasheet_informed",
+      "setup": {
+        "adc_bits": 12,
+        "coefficient_fraction_bits": 12,
+        "output_fraction_bits": 10,
+        "noise_uv": 1000,
+        "reference_uv": 5000000,
+        "output_integer_bits": 1,
+        "coefficient_integer_bits": 3
+      },
+      "offset_bound": "1/4096",
+      "pool_size": 25,
+      "profile": "C_envelope"
+    },
+    {
+      "case": "MCP_C16_O12_N0_ideal",
+      "family": "datasheet_informed",
+      "setup": {
+        "adc_bits": 12,
+        "coefficient_fraction_bits": 16,
+        "output_fraction_bits": 12,
+        "noise_uv": 0,
+        "reference_uv": 5000000,
+        "output_integer_bits": 1,
+        "coefficient_integer_bits": 3
+      },
+      "offset_bound": "1/4096",
+      "pool_size": 25,
+      "profile": "ideal"
+    },
+    {
+      "case": "MCP_C16_O12_N0_offset_only",
+      "family": "datasheet_informed",
+      "setup": {
+        "adc_bits": 12,
+        "coefficient_fraction_bits": 16,
+        "output_fraction_bits": 12,
+        "noise_uv": 0,
+        "reference_uv": 5000000,
+        "output_integer_bits": 1,
+        "coefficient_integer_bits": 3
+      },
+      "offset_bound": "1/4096",
+      "pool_size": 25,
+      "profile": "offset_only"
+    },
+    {
+      "case": "MCP_C16_O12_N0_B_envelope",
+      "family": "datasheet_informed",
+      "setup": {
+        "adc_bits": 12,
+        "coefficient_fraction_bits": 16,
+        "output_fraction_bits": 12,
+        "noise_uv": 0,
+        "reference_uv": 5000000,
+        "output_integer_bits": 1,
+        "coefficient_integer_bits": 3
+      },
+      "offset_bound": "1/4096",
+      "pool_size": 25,
+      "profile": "B_envelope"
+    },
+    {
+      "case": "MCP_C16_O12_N0_C_envelope",
+      "family": "datasheet_informed",
+      "setup": {
+        "adc_bits": 12,
+        "coefficient_fraction_bits": 16,
+        "output_fraction_bits": 12,
+        "noise_uv": 0,
+        "reference_uv": 5000000,
+        "output_integer_bits": 1,
+        "coefficient_integer_bits": 3
+      },
+      "offset_bound": "1/4096",
+      "pool_size": 25,
+      "profile": "C_envelope"
+    },
+    {
+      "case": "MCP_C16_O12_N1000_ideal",
+      "family": "datasheet_informed",
+      "setup": {
+        "adc_bits": 12,
+        "coefficient_fraction_bits": 16,
+        "output_fraction_bits": 12,
+        "noise_uv": 1000,
+        "reference_uv": 5000000,
+        "output_integer_bits": 1,
+        "coefficient_integer_bits": 3
+      },
+      "offset_bound": "1/4096",
+      "pool_size": 25,
+      "profile": "ideal"
+    },
+    {
+      "case": "MCP_C16_O12_N1000_offset_only",
+      "family": "datasheet_informed",
+      "setup": {
+        "adc_bits": 12,
+        "coefficient_fraction_bits": 16,
+        "output_fraction_bits": 12,
+        "noise_uv": 1000,
+        "reference_uv": 5000000,
+        "output_integer_bits": 1,
+        "coefficient_integer_bits": 3
+      },
+      "offset_bound": "1/4096",
+      "pool_size": 25,
+      "profile": "offset_only"
+    },
+    {
+      "case": "MCP_C16_O12_N1000_B_envelope",
+      "family": "datasheet_informed",
+      "setup": {
+        "adc_bits": 12,
+        "coefficient_fraction_bits": 16,
+        "output_fraction_bits": 12,
+        "noise_uv": 1000,
+        "reference_uv": 5000000,
+        "output_integer_bits": 1,
+        "coefficient_integer_bits": 3
+      },
+      "offset_bound": "1/4096",
+      "pool_size": 25,
+      "profile": "B_envelope"
+    },
+    {
+      "case": "MCP_C16_O12_N1000_C_envelope",
+      "family": "datasheet_informed",
+      "setup": {
+        "adc_bits": 12,
+        "coefficient_fraction_bits": 16,
+        "output_fraction_bits": 12,
+        "noise_uv": 1000,
+        "reference_uv": 5000000,
+        "output_integer_bits": 1,
+        "coefficient_integer_bits": 3
+      },
+      "offset_bound": "1/4096",
+      "pool_size": 25,
+      "profile": "C_envelope"
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "machine": "x86_64",
+  "processor": "",
+  "python": "3.12.16",
+  "smt_backend": "z3-native",
+  "repeats": 3,
+  "seed": 20261229,
+  "node_limit": 20000,
+  "enum_limit": 10000,
+  "timeout_ms": 3000,
+  "candidate_inputs_uv": [
+    0,
+    63000,
+    125000,
+    250000,
+    375000,
+    500000,
+    750000,
+    999999,
+    1000000
+  ],
+  "models": [
+    "normal",
+    "gain_error",
+    "offset_error",
+    "rounding_error",
+    "overflow_wrap",
+    "clipping"
+  ],
+  "methods": [
+    "raw_enum",
+    "raw_tree",
+    "compressed_tree",
+    "smt"
+  ],
+  "cases": [
+    {
+      "name": "A8_low_requant",
+      "adc_bits": 8,
+      "coefficient_bits": 6,
+      "output_bits": 2,
+      "noise_uv": 1000,
+      "offset_bound": "1/32"
+    },
+    {
+      "name": "A8_wide_offset",
+      "adc_bits": 8,
+      "coefficient_bits": 6,
+      "output_bits": 6,
+      "noise_uv": 1000,
+      "offset_bound": "3/32"
+    },
+    {
+      "name": "A8_equal_zero_noise",
+      "adc_bits": 8,
+      "coefficient_bits": 8,
+      "output_bits": 8,
+      "noise_uv": 0,
+      "offset_bound": "1/32"
+    },
+    {
+      "name": "A8_mid_requant",
+      "adc_bits": 8,
+      "coefficient_bits": 10,
+      "output_bits": 2,
+      "noise_uv": 1000,
+      "offset_bound": "1/32"
+    },
+    {
+      "name": "A8_mid_partial",
+      "adc_bits": 8,
+      "coefficient_bits": 10,
+      "output_bits": 6,
+      "noise_uv": 1000,
+      "offset_bound": "1/32"
+    },
+    {
+      "name": "A8_mid_equal",
+      "adc_bits": 8,
+      "coefficient_bits": 10,
+      "output_bits": 10,
+      "noise_uv": 1000,
+      "offset_bound": "1/32"
+    },
+    {
+      "name": "A8_large_requant",
+      "adc_bits": 8,
+      "coefficient_bits": 16,
+      "output_bits": 2,
+      "noise_uv": 1000,
+      "offset_bound": "1/32"
+    },
+    {
+      "name": "A8_large_partial",
+      "adc_bits": 8,
+      "coefficient_bits": 16,
+      "output_bits": 12,
+      "noise_uv": 1000,
+      "offset_bound": "1/32"
+    },
+    {
+      "name": "A12_low_requant",
+      "adc_bits": 12,
+      "coefficient_bits": 6,
+      "output_bits": 2,
+      "noise_uv": 1000,
+      "offset_bound": "1/32"
+    },
+    {
+      "name": "A12_wide_offset",
+      "adc_bits": 12,
+      "coefficient_bits": 6,
+      "output_bits": 6,
+      "noise_uv": 1000,
+      "offset_bound": "3/32"
+    },
+    {
+      "name": "A12_equal_zero_noise",
+      "adc_bits": 12,
+      "coefficient_bits": 8,
+      "output_bits": 8,
+      "noise_uv": 0,
+      "offset_bound": "1/32"
+    },
+    {
+      "name": "A12_mid_requant",
+      "adc_bits": 12,
+      "coefficient_bits": 10,
+      "output_bits": 2,
+      "noise_uv": 1000,
+      "offset_bound": "1/32"
+    },
+    {
+      "name": "A12_mid_partial",
+      "adc_bits": 12,
+      "coefficient_bits": 10,
+      "output_bits": 6,
+      "noise_uv": 1000,
+      "offset_bound": "1/32"
+    },
+    {
+      "name": "A12_mid_equal",
+      "adc_bits": 12,
+      "coefficient_bits": 10,
+      "output_bits": 10,
+      "noise_uv": 1000,
+      "offset_bound": "1/32"
+    },
+    {
+      "name": "A12_large_requant",
+      "adc_bits": 12,
+      "coefficient_bits": 16,
+      "output_bits": 2,
+      "noise_uv": 1000,
+      "offset_bound": "1/32"
+    },
+    {
+      "name": "A12_large_partial",
+      "adc_bits": 12,
+      "coefficient_bits": 16,
+      "output_bits": 12,
+      "noise_uv": 1000,
+      "offset_bound": "1/32"
+    }
+  ]
+}
